@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karo Pitch · fuel Bharat’s next unicorn</title>
+    <!-- Font Awesome 6 (free) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- Google Fonts: Outfit (modern, clean, startup vibe) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Outfit", sans-serif;
+        background: #f8fafd;
+        color: #0a1929;
+        line-height: 1.5;
+        scroll-behavior: smooth;
+      }
+
+      .container {
+        max-width: 1300px;
+        margin: 0 auto;
+        padding: 0 28px;
+      }
+
+      /* sleek glassmorphism nav */
+      .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 24px 0;
+        flex-wrap: wrap;
+        gap: 24px;
+      }
+
+      .logo {
+        font-size: 2rem;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        background: linear-gradient(135deg, #102b4e, #20487a);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .logo span {
+        font-weight: 300;
+        background: none;
+        -webkit-text-fill-color: #20487a;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 2.5rem;
+        font-weight: 500;
+        color: #1f3a6b;
+        background: rgba(255, 255, 255, 0.5);
+        backdrop-filter: blur(4px);
+        padding: 10px 20px;
+        border-radius: 80px;
+        border: 1px solid rgba(23, 55, 120, 0.1);
+      }
+      .nav-links a {
+        text-decoration: none;
+        color: inherit;
+        transition: 0.2s;
+      }
+      .nav-links a:hover {
+        color: #1f4fcf;
+      }
+
+      .nav-actions {
+        display: flex;
+        gap: 16px;
+      }
+      .btn-ghost {
+        background: transparent;
+        border: 1.5px solid #1e3f7a;
+        color: #1e3f7a;
+        padding: 10px 24px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: 0.2s;
+        cursor: default;
+        box-shadow: 0 2px 6px rgba(0, 30, 70, 0.05);
+      }
+      .btn-ghost:hover {
+        background: #f0f5ff;
+      }
+      .btn-solid {
+        background: #1f3f81;
+        border: none;
+        color: white;
+        padding: 10px 30px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        cursor: default;
+        box-shadow: 0 12px 24px -12px #1f3f81;
+        transition: 0.2s;
+      }
+
+      /* unified button style */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 14px 36px;
+        border-radius: 60px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: 0.2s;
+        border: none;
+        cursor: default;
+        font-size: 1.05rem;
+        white-space: nowrap;
+      }
+      .btn.primary {
+        background: #0e2a50;
+        color: white;
+        box-shadow: 0 20px 30px -12px #0e2a50;
+      }
+      .btn.secondary {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(8px);
+        color: #0e2a50;
+        border: 1.5px solid #0e2a50;
+      }
+
+      section {
+        padding: 90px 0;
+        border-bottom: 1px solid rgba(0, 27, 65, 0.04);
+      }
+
+      .section-title {
+        font-size: 2.6rem;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        margin-bottom: 20px;
+        color: #08203b;
+      }
+      .section-title i {
+        color: #2750ae;
+        font-size: 2.2rem;
+        margin-right: 12px;
+      }
+      .section-sub {
+        font-size: 1.25rem;
+        color: #2d4570;
+        max-width: 700px;
+        margin-bottom: 48px;
+        font-weight: 350;
+      }
+
+      /* HERO – more dynamic */
+      .hero {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        flex-wrap: wrap;
+      }
+      .hero-content {
+        flex: 1 1 400px;
+      }
+      .hero h1 {
+        font-size: 4.2rem;
+        font-weight: 800;
+        line-height: 1.1;
+        letter-spacing: -0.04em;
+        background: linear-gradient(150deg, #09203f, #284f9b);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 25px;
+      }
+      .hero h1 i {
+        background: none;
+        -webkit-text-fill-color: #f5b042;
+        font-size: 3.8rem;
+      }
+      .hero p {
+        font-size: 1.35rem;
+        color: #2b4270;
+        max-width: 560px;
+        margin-bottom: 40px;
+        border-left: 5px solid #f5b042;
+        padding-left: 24px;
+      }
+      .hero-buttons {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .hero-graphic {
+        flex: 1 1 340px;
+        background: radial-gradient(circle at 30% 30%, #ebf3ff, #d6e5ff);
+        border-radius: 50px;
+        padding: 40px 20px;
+        text-align: center;
+        box-shadow: 0 45px 60px -30px #132d5a;
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+      }
+      .hero-graphic i {
+        font-size: 8rem;
+        color: #183d75;
+        filter: drop-shadow(0 20px 10px #ffffff70);
+        animation: levitate 4s infinite alternate;
+      }
+      @keyframes levitate {
+        0% {
+          transform: translateY(0) rotate(0deg);
+        }
+        100% {
+          transform: translateY(-15px) rotate(2deg);
+        }
+      }
+      .floating-badge {
+        background: white;
+        border-radius: 60px;
+        padding: 10px 24px;
+        display: inline-block;
+        font-weight: 600;
+        margin-top: 28px;
+        box-shadow: 0 8px 22px #10214230;
+        color: #102142;
+      }
+
+      /* about – stronger mission */
+      .about-premium {
+        display: flex;
+        gap: 40px;
+        background: linear-gradient(145deg, #ffffff, #f6faff);
+        border-radius: 70px;
+        padding: 60px 50px;
+        box-shadow: 0 35px 50px -40px #091c40;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .mission-block {
+        flex: 2;
+      }
+      .mission-block h3 {
+        font-size: 2rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+      }
+      .mission-highlight {
+        background: #0a2540;
+        color: white;
+        padding: 35px;
+        border-radius: 50px;
+        flex: 1.1;
+        box-shadow: 0 30px 30px -20px #0a2540;
+      }
+      .mission-highlight i {
+        font-size: 2.8rem;
+        color: #ffcd7e;
+        margin-bottom: 15px;
+      }
+
+      /* steps with micro-interactions */
+      .steps-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin: 40px 0 20px;
+      }
+      .step-item {
+        background: white;
+        flex: 1 1 200px;
+        padding: 36px 22px;
+        border-radius: 40px;
+        text-align: center;
+        box-shadow: 0 30px 40px -28px #17325f30;
+        border: 1px solid #ffffff;
+        transition: all 0.25s ease;
+      }
+      .step-item:hover {
+        transform: scale(1.02) translateY(-6px);
+        border-color: #bac9ff;
+      }
+      .step-icon {
+        background: #dce7ff;
+        width: 80px;
+        height: 80px;
+        line-height: 80px;
+        border-radius: 30px;
+        margin: 0 auto 24px;
+        font-size: 2.5rem;
+        color: #17366f;
+      }
+
+      /* category cloud */
+      .chip-cloud {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin: 40px 0;
+      }
+      .chip-modern {
+        background: white;
+        border-radius: 60px;
+        padding: 18px 32px;
+        font-weight: 600;
+        color: #002256;
+        box-shadow: 0 8px 16px -6px #dbe5ff;
+        border: 1px solid #eaf1ff;
+        font-size: 1.15rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        transition: 0.1s;
+      }
+      .chip-modern i {
+        color: #ff9f2e;
+      }
+
+      /* investor + featured combo */
+      .investor-premium {
+        background: #02132d;
+        border-radius: 70px;
+        padding: 55px 50px;
+        color: white;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .investor-premium h2 {
+        font-size: 2.8rem;
+        font-weight: 600;
+        color: white;
+      }
+      .investor-tag {
+        background: rgba(255, 255, 255, 0.12);
+        border-radius: 60px;
+        padding: 16px 32px;
+        font-size: 1.2rem;
+        border: 1px solid #ffffff30;
+      }
+
+      .startup-cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin: 40px 0;
+      }
+      .card-modern {
+        background: white;
+        flex: 1 1 250px;
+        border-radius: 40px;
+        padding: 30px;
+        box-shadow: 0 30px 40px -30px #142e5a;
+        border: 1px solid #ebefff;
+      }
+      .card-category {
+        background: #e0eaff;
+        color: #003994;
+        font-weight: 600;
+        font-size: 0.9rem;
+        padding: 5px 15px;
+        border-radius: 30px;
+        display: inline-block;
+        margin-bottom: 18px;
+      }
+
+      /* karostartup section premium */
+      .ks-premium {
+        background: #f0f5ff;
+        border-radius: 70px;
+        padding: 60px 50px;
+        display: flex;
+        gap: 40px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .ks-stats-grid {
+        display: flex;
+        gap: 50px;
+      }
+      .ks-stat {
+        font-size: 3rem;
+        font-weight: 800;
+        color: #1a3d75;
+      }
+
+      /* final cta big */
+      .cta-final {
+        background: linear-gradient(120deg, #02122b, #17315f);
+        border-radius: 100px;
+        padding: 80px 40px;
+        text-align: center;
+        color: white;
+      }
+      .cta-final h2 {
+        font-size: 3.8rem;
+        font-weight: 700;
+        color: white;
+        margin-bottom: 30px;
+      }
+      .cta-final .btn.primary {
+        background: white;
+        color: #0a1f3b;
+        box-shadow: 0 20px 30px -12px #00000030;
+      }
+
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        padding: 40px 0 30px;
+        color: #253e62;
+      }
+
+      @media (max-width: 700px) {
+        .hero h1 {
+          font-size: 3rem;
+        }
+        .section-title {
+          font-size: 2.2rem;
+        }
+        .nav-links {
+          display: none;
+        } /* simplify for mobile demo */
+      }
+
+      /* all interactive elements are demo only */
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar">
+        <div class="logo">KARO <span>PITCH</span></div>
+        <div class="nav-links">
+          <a href="#">Home</a>
+          <a href="#">For founders</a>
+          <a href="#">For investors</a>
+          <a href="#">Success</a>
+        </div>
+        <div class="nav-actions">
+          <span class="btn-ghost"
+            ><i class="far fa-bookmark"></i> Shortlist</span
+          >
+          <span class="btn-solid"><i class="fas fa-bolt"></i> Apply</span>
+        </div>
+      </nav>
+    </div>
+
+    <!-- HERO section – max impact -->
+    <section style="padding-top: 20px">
+      <div class="container hero">
+        <div class="hero-content">
+          <h1>
+            Pitch Your Startup to India’s <i class="fas fa-star"></i> Top
+            Investors.
+          </h1>
+          <p>
+            Karo Pitch is a platform where founders from across India can pitch
+            their startups and raise funding.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn primary" href="#"
+              ><i class="fas fa-rocket"></i> Apply to Pitch</a
+            >
+            <a class="btn secondary" href="#"
+              ><i class="fas fa-compass"></i> Explore Startups</a
+            >
+          </div>
+          <div
+            style="
+              margin-top: 40px;
+              display: flex;
+              gap: 36px;
+              color: #0f2e52;
+              font-weight: 500;
+            "
+          >
+            <span
+              ><i class="fas fa-check-circle" style="color: #f5b042"></i> 300+
+              funded</span
+            >
+            <span
+              ><i class="fas fa-check-circle" style="color: #f5b042"></i> 1200+
+              investors</span
+            >
+          </div>
+        </div>
+        <div class="hero-graphic">
+          <i class="fas fa-handshake"></i>
+          <div class="floating-badge">
+            <i class="fas fa-indian-rupee-sign"></i> ₹450Cr+ raised
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Karo Pitch (strong mission) -->
+    <section>
+      <div class="container about-premium">
+        <div class="mission-block">
+          <span
+            style="
+              background: #1f3c7c;
+              color: white;
+              padding: 8px 24px;
+              border-radius: 40px;
+              font-weight: 500;
+            "
+            >⚡ why we exist</span
+          >
+          <h3 style="margin-top: 30px">
+            We exist to open funding for Bharat’s builders.
+          </h3>
+          <p style="font-size: 1.2rem; color: #1e3765">
+            Thousands of founders build amazing, profitable businesses but lack
+            access to the right investors. Karo Pitch — a discovery & event
+            platform — bridges that gap. Founded by the KaroStartup team, we’ve
+            already helped 100+ startups get funded.
+          </p>
+        </div>
+        <div class="mission-highlight">
+          <i class="fas fa-quote-right"></i>
+          <p style="font-size: 1.5rem; font-weight: 450; margin-bottom: 20px">
+            “We made funding borderless — from metros to tier 2/3 cities.”
+          </p>
+          <div style="display: flex; gap: 15px; align-items: center">
+            <i class="fas fa-circle" style="font-size: 0.8rem"></i
+            ><span> mission: back 500 startups by 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-step process more dynamic -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">
+          <i class="fas fa-chart-simple"></i> Your 4‑step flywheel
+        </h2>
+        <div class="steps-grid">
+          <div class="step-item">
+            <div class="step-icon"><i class="fas fa-pen"></i></div>
+            <h3>1. Apply</h3>
+            <p>with deck & 2-min video</p>
+          </div>
+          <div class="step-item">
+            <div class="step-icon"><i class="fas fa-filter"></i></div>
+            <h3>2. Shortlist</h3>
+            <p>by KaroStartup curation</p>
+          </div>
+          <div class="step-item">
+            <div class="step-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>3. Pitch live</h3>
+            <p>to 50+ investors</p>
+          </div>
+          <div class="step-item">
+            <div class="step-icon"><i class="fas fa-rocket"></i></div>
+            <h3>4. Raise</h3>
+            <p>term sheets & scale</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who can apply – category chips with icons -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">
+          <i class="fas fa-users"></i> Who can apply
+        </h2>
+        <div class="chip-cloud">
+          <span class="chip-modern"
+            ><i class="fas fa-cart-shopping"></i> D2C brands</span
+          >
+          <span class="chip-modern"
+            ><i class="fas fa-mug-saucer"></i> Consumer startups</span
+          >
+          <span class="chip-modern"><i class="fas fa-industry"></i> MSMEs</span>
+          <span class="chip-modern"><i class="fas fa-cloud"></i> SaaS</span>
+          <span class="chip-modern"
+            ><i class="fas fa-gear"></i> Manufacturing</span
+          >
+          <span class="chip-modern"
+            ><i class="fas fa-location-dot"></i> Bharat-first</span
+          >
+          <span class="chip-modern"><i class="fas fa-flask"></i> DeepTech</span>
+          <span class="chip-modern"
+            ><i class="fas fa-tractor"></i> AgriTech</span
+          >
+        </div>
+        <p style="color: #23457a; margin-top: 36px">
+          <i class="fas fa-circle-exclamation"></i> No stage bar – if you have
+          traction or a stellar team, apply.
+        </p>
+      </div>
+    </section>
+
+    <!-- investors section - bold -->
+    <section>
+      <div class="container investor-premium">
+        <div>
+          <h2>Meet investors on the hunt.</h2>
+          <p class="investor-tag">
+            <i class="fas fa-eye"></i> 80+ VC firms & angels attend every batch
+          </p>
+        </div>
+        <div style="display: flex; gap: 30px; font-size: 2rem">
+          <i class="fas fa-building-columns"></i>
+          <i class="fas fa-chart-pie"></i>
+          <i class="fas fa-hand-holding-dollar"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured startups (elevated cards) -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">
+          <i class="fas fa-crown"></i> Featured startups
+        </h2>
+        <div class="startup-cards">
+          <div class="card-modern">
+            <span class="card-category">D2C</span>
+            <h3>Nilā</h3>
+            <p>handwoven natural dye apparel · 2.5Cr ARR</p>
+            <i class="fas fa-star" style="color: #f5b042"></i
+            ><i class="fas fa-star" style="color: #f5b042"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <div class="card-modern">
+            <span class="card-category">SaaS</span>
+            <h3>Uniview</h3>
+            <p>campus recruitment for tier-2 colleges · 100+ colleges</p>
+          </div>
+          <div class="card-modern">
+            <span class="card-category">Manufacturing</span>
+            <h3>EcoForm</h3>
+            <p>agri-waste packaging · ₹2Cr pre-series A</p>
+          </div>
+          <div class="card-modern">
+            <span class="card-category">Bharat</span>
+            <h3>Gramin AI</h3>
+            <p>voice-first farmer assistant · 50k farmers</p>
+          </div>
+        </div>
+        <div style="text-align: right">
+          <a href="#" style="color: #1e3f7a">→ view all startups</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KaroStartup story (elevated) -->
+    <section>
+      <div class="container ks-premium">
+        <div style="flex: 1">
+          <h2 class="section-title" style="margin-bottom: 16px">
+            📰 From KaroStartup
+          </h2>
+          <p>
+            India’s biggest startup story platform. 3,500+ founder stories,
+            200k+ community. Karo Pitch is our bridge to funding.
+          </p>
+          <div class="ks-stats-grid" style="margin-top: 36px">
+            <div><span class="ks-stat">3.5k+</span><br />startups covered</div>
+            <div><span class="ks-stat">200k+</span><br />community</div>
+          </div>
+        </div>
+        <div
+          style="
+            background: #ffffff;
+            border-radius: 50px;
+            padding: 30px;
+            box-shadow: 0 20px 30px #00000010;
+          "
+        >
+          <i
+            class="fas fa-quote-left"
+            style="font-size: 3rem; color: #1f3f81"
+          ></i>
+          <p style="font-size: 1.2rem">
+            "We've seen thousands of startups — Karo Pitch is the natural next
+            step."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA (massive) -->
+    <section style="border-bottom: none">
+      <div class="container cta-final">
+        <h2>Ready to Pitch Your Startup?</h2>
+        <div
+          style="
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            flex-wrap: wrap;
+          "
+        >
+          <a class="btn primary" href="#"
+            ><i class="fas fa-bolt"></i> Apply Now</a
+          >
+          <a
+            class="btn secondary"
+            href="#"
+            style="
+              background: rgba(255, 255, 255, 0.1);
+              color: white;
+              border-color: white;
+            "
+            ><i class="fas fa-handshake"></i> Partner With Us</a
+          >
+        </div>
+        <p style="margin-top: 40px; opacity: 0.8">
+          <i class="fas fa-calendar-check"></i> next deadline: 15 May · only 40
+          spots
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="footer">
+        <span>© 2025 Karo Pitch (by KaroStartup)</span>
+        <span
+          ><i class="fab fa-linkedin"></i> <i class="fab fa-twitter"></i>
+          <i class="fab fa-instagram"></i
+        ></span>
+      </div>
+    </div>
+  </body>
+</html>
